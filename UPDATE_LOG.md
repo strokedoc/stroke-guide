@@ -15,6 +15,7 @@ Literature checked through mid-December 2026 (PubMed, journal and society sites)
 | ICH hemostatic drugs | Note on the tranexamic acid IPD meta-analysis under the 2b row | JNNP 2026;97:797, doi:10.1136/jnnp-2025-338291 |
 | ICH, after the acute phase | Note with PRESTIGE-AF and ENRICH-AF figures under the AF table | Lancet 2025;405:927; ESC Congress August 2026 (not yet in a journal) |
 | Anticoagulation reversal | Source line now cites the NCS/SCCM focused update, which also favors 4F-PCC over andexanet | Neurocrit Care 2026;45:887–911 |
+| Anticoagulation reversal | Andexanet wording corrected in the picker and the reversal note: the manufacturer withdrew it for commercial reasons, and the FDA separately judged its risks to outweigh its benefits. ANNEXA-I's thrombotic signal is now stated as a separate fact, not as the cause | FDA safety communication, Update on the Safety of Andexxa, December 22, 2025 |
 | Trial library | Rows for MILD-MT, LATE-MT, INSIST-IT, BRETIS-TNK2, PRESTIGE-AF, ENRICH-AF | as above |
 | About | Version line now says trials through November 2026; NCS/SCCM update added to sources | |
 
