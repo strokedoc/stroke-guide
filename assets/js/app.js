@@ -1231,12 +1231,12 @@
   if (revOut) {
     var REVERSAL = {
       vka: '<div class="note note--ok"><div class="note__t"><span class="cor cor-1">COR 1</span> 4-factor PCC <em>plus</em> vitamin K 10 mg IV</div>' +
-        '<p style="margin-bottom:0"><strong>4-factor PCC 25–50 units/kg</strong> (INR-based per product label) <span class="loe">B-R</span>, and <strong>vitamin K 10 mg IV directly after</strong> the factor replacement <span class="cor cor-1">COR 1</span> <span class="loe">C-LD</span> — PCC works in minutes, vitamin K sustains the correction for hours. Give both.</p></div>',
-      xa: '<div class="note note--ok"><div class="note__t"><span class="cor cor-2a">COR 2a</span> Andexanet alfa</div>' +
-        '<p><strong>Low dose</strong> — 400 mg bolus, then 480 mg over 2 h — if the last dose was ≥8 h earlier, or apixaban ≤5 mg / rivaroxaban ≤10 mg. <strong>High dose</strong> — 800 mg bolus, then 960 mg over 2 h — otherwise, or when dose or timing is unknown <span class="loe">B-NR</span>. ANNEXA-I enrolled within 15 h of the last dose.</p>' +
-        '<p style="margin-bottom:0">If andexanet is unavailable: <strong>4-factor or activated PCC</strong> may be considered <span class="cor cor-2b">COR 2b</span> <span class="loe">B-NR</span>. Weigh ANNEXA-I\'s thrombotic signal — the trial summary is below.</p></div>',
+        '<p style="margin-bottom:0"><strong>4-factor PCC 25–50 units/kg</strong> in preference to plasma (INR-based per product label) <span class="loe">B-R</span>, and <strong>vitamin K 10 mg IV directly after</strong> the factor replacement <span class="cor cor-1">COR 1</span> <span class="loe">C-LD</span> — PCC works in minutes, vitamin K sustains the correction. Give both. INR 1.3–1.9: PCC may be reasonable <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p></div>',
+      xa: '<div class="note note--ok"><div class="note__t"><span class="cor cor-2b">COR 2b</span> 4-factor PCC or activated PCC</div>' +
+        '<p>4-factor PCC or aPCC may be reasonable to improve hemostasis <span class="loe">B-NR</span>; 4-factor PCC has more observational support and is more widely available. Last dose within a few hours: activated charcoal may be reasonable <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p>' +
+        '<p style="margin-bottom:0"><strong>Andexanet alfa has no 2026 recommendation</strong> — withdrawn from the US market in December 2025 after ANNEXA-I\'s thrombotic signal. The trial summary is below.</p></div>',
       dabi: '<div class="note note--ok"><div class="note__t"><span class="cor cor-2a">COR 2a</span> Idarucizumab 5 g IV</div>' +
-        '<p style="margin-bottom:0"><strong>Idarucizumab 5 g IV</strong> (two 2.5 g doses) <span class="loe">B-NR</span>. If unavailable, activated PCC or PCC may be considered <span class="cor cor-2b">COR 2b</span>. Dabigatran is dialyzable.</p></div>',
+        '<p style="margin-bottom:0"><strong>Idarucizumab 5 g IV</strong> (two 2.5 g doses) <span class="loe">B-NR</span>. If unavailable: 4-factor PCC or aPCC, or renal replacement therapy <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>. Recent dose: activated charcoal may be reasonable <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p></div>',
       ufh: '<div class="note note--ok"><div class="note__t"><span class="cor cor-2a">COR 2a</span> Protamine sulfate</div>' +
         '<p style="margin-bottom:0">Reasonable for reversal of unfractionated heparin <span class="loe">C-LD</span>.</p></div>',
       lmwh: '<div class="note note--warn"><div class="note__t"><span class="cor cor-2b">COR 2b</span> Protamine — partial reversal only</div>' +
@@ -1244,7 +1244,7 @@
       lytic: '<div class="note note--warn"><div class="note__t">Cryoprecipitate ± antifibrinolytic</div>' +
         '<p style="margin-bottom:0">Follow the <a href="#complications-ivt">post-thrombolysis bleeding protocol</a> — stop any infusion, fibrinogen, imaging (Table 5, AIS guideline).</p></div>',
       apt: '<div class="note note--danger"><div class="note__t"><span class="cor cor-3h">COR 3: Harm</span> Do not transfuse platelets reflexively</div>' +
-        '<p style="margin-bottom:0">In aspirin-associated ICH <em>not</em> undergoing emergency neurosurgery, platelet transfusion is potentially harmful — PATCH found worse outcomes <span class="loe">B-R</span>. Where emergency neurosurgery is planned, transfusion <em>might</em> be considered <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>; desmopressin is of uncertain effectiveness <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p></div>'
+        '<p style="margin-bottom:0">In antiplatelet-associated ICH <em>not</em> going to emergency surgery, platelet transfusion is potentially harmful — PATCH found worse outcomes <span class="loe">B-R</span>. Where emergency neurosurgery is planned, transfusion <em>might</em> be considered <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>; desmopressin, with or without platelets, is of uncertain effectiveness <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p></div>'
     };
     var renderReversal = function () {
       var v = $('#revAgent').value;

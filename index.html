@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light" data-version="1.29.1">
+<html lang="en" data-theme="light" data-version="1.30.0">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -190,7 +190,7 @@
 
   <div class="footer">
     <p><strong>Harsh Patel, MD</strong> · Vascular Neurologist — <a href="#about">about this guide</a></p>
-    <p>Source of record: Prabhakaran S, et al. <em>2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke.</em> Stroke. 2026;57. doi:10.1161/STR.0000000000000513. Where content comes from elsewhere — the 2022 ICH guideline, or trials published after the guideline's literature cut-off — it is labeled as such at the point of use.</p>
+    <p>Source of record: Prabhakaran S, et al. <em>2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke.</em> Stroke. 2026;57. doi:10.1161/STR.0000000000000513. Where content comes from elsewhere — the 2026 ICH guideline, or trials published after the guideline's literature cut-off — it is labeled as such at the point of use.</p>
   </div>
 </section>
 
@@ -394,7 +394,7 @@
   </table></div>
   <div class="note">
     <div class="note__t">INTERACT4 — why the field BP target is a recommendation against</div>
-    <p style="margin-bottom:0">INTERACT4 (NEJM 2024, n=2404, China) gave IV urapidil in the ambulance to suspected stroke with a motor deficit and SBP ≥150 within 2 h of onset, targeting SBP 130–140, before anyone knew whether the stroke was ischemic or hemorrhagic. Overall: no difference in 90-day mRS (common OR 1.00, 95% CI 0.87–1.15). By stroke type it split: <strong>worse outcomes in ischemic stroke</strong> (OR 1.30, 1.06–1.60) and better outcomes in hemorrhage (OR 0.75, 0.60–0.92). Those are subgroup findings, but they explain the rule: without a scan, you cannot know which patient you are treating.</p>
+    <p style="margin-bottom:0">INTERACT4 (NEJM 2024, n=2404, China) gave IV urapidil in the ambulance to suspected stroke with a motor deficit and SBP ≥150 within 2 h of onset, targeting SBP 130–140, before anyone knew whether the stroke was ischemic or hemorrhagic. Overall: no difference in 90-day mRS (common OR 1.00, 95% CI 0.87–1.15). By stroke type it split: <strong>worse outcomes in ischemic stroke</strong> (OR 1.30, 1.06–1.60) and better outcomes in hemorrhage (OR 0.75, 0.60–0.92). Those are subgroup findings, but they explain the rule: without a scan, you cannot know which patient you are treating. Once a mobile stroke unit scan has shown hemorrhage, the 2026 ICH guideline allows field lowering to 130–140 <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span> — see <a href="#ich">Intracerebral hemorrhage</a>.</p>
   </div>
   <p class="src">The ambulance's job is recognition, prenotification and destination. Section 2.3, 2026 AHA/ASA AIS guideline.</p>
 
@@ -1850,103 +1850,145 @@
   <h1>Spontaneous intracerebral hemorrhage</h1>
   <div class="note note--warn">
     <div class="note__t">Different source document</div>
-    <p>This section is <strong>not</strong> from the 2026 AIS guideline, which covers ischemic stroke only. It draws on the <strong>2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage</strong> (<a href="https://doi.org/10.1161/STR.0000000000000407" rel="noopener">doi:10.1161/STR.0000000000000407</a>) plus named trials published since.</p>
-    <p style="margin-bottom:0"><strong>Sourcing note.</strong> The class and level labels in this section and in <a href="#reversal">Anticoagulation reversal</a> were read off the full text of the 2022 guideline and checked recommendation by recommendation. Where a trial published after 2022 is cited — INTERACT3, ENRICH, ANNEXA-I — it is named as such and carries no class label, because none has been assigned yet.</p>
+    <p>This section is <strong>not</strong> from the 2026 AIS guideline, which covers ischemic stroke only. It draws on the <strong>2026 AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage</strong> (Ziai WC, Sheth KN, et al. <em>Stroke</em>, published 17 December 2026; <a href="https://doi.org/10.1161/STR.0000000000000541" rel="noopener">doi:10.1161/STR.0000000000000541</a>), which replaces the 2022 guideline.</p>
+    <p style="margin-bottom:0"><strong>Sourcing note.</strong> The class and level labels in this section and in <a href="#reversal">Anticoagulation reversal</a> were read off the 2026 guideline's recommendation tables. INTERACT3, INTERACT4, ENRICH, SWITCH, ANNEXA-I, FASTEST and TRIDENT all sit inside its evidence base now, so none of them is marked post-guideline here.</p>
   </div>
 
-  <p class="lede">Hematoma expansion happens in the first hours and predicts death. Everything in the acute phase is aimed at that window: pressure, reversal, and a surgical decision.</p>
+  <p class="lede">Hematoma expansion happens in the first hours and predicts death. The 2026 guideline treats ICH as a time-critical emergency in its own right — a "Code ICH" with door-to-treatment clocks, like a stroke code.</p>
 
-  <h2>The first hour</h2>
+  <h2>Code ICH: the first hour</h2>
+  <p>A <strong>bundle</strong> started within 6 h of onset — early intensive SBP lowering, strict glucose control, antipyrexia, and reversal of warfarin within 1 h of arrival — is recommended to improve functional outcome <span class="cor cor-1">COR 1</span> <span class="loe">B-R</span> (INTERACT3). Hospitals should build it as a standard protocol with timed metrics <span class="cor cor-2a">COR 2a</span> <span class="loe">C-EO</span>:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Step</th><th>Clock (from ED arrival)</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Neuroimaging</strong> — non-contrast CT (or MRI); volume by ABC/2, intraventricular extension, lobar vs deep, midline shift</td><td>≤25 min</td></tr>
+      <tr><td><strong>First antihypertensive dose</strong></td><td>≤60 min</td></tr>
+      <tr><td><strong>SBP 130–140 reached</strong></td><td>≤30 min from starting treatment</td></tr>
+      <tr><td><strong>Anticoagulant reversal started</strong> — stop the anticoagulant, reverse by agent and residual effect. <a href="#reversal">Reversal table →</a></td><td>≤60 min</td></tr>
+      <tr><td><strong>Neurosurgical consultation</strong></td><td>≤60 min</td></tr>
+      <tr><td><strong>ED to ICU</strong>, when ICU care is needed <span class="cor cor-2a">COR 2a</span> <span class="loe">C-LD</span></td><td>≤3 h</td></tr>
+    </tbody>
+  </table></div>
   <div class="card">
-    <ol>
-      <li><strong>Airway, GCS, NIHSS.</strong> Note the exact time of onset and the last dose of any anticoagulant.</li>
-      <li><strong>Non-contrast CT</strong> — volume by ABC/2, intraventricular extension, location (lobar vs deep), midline shift.</li>
-      <li><strong>Blood pressure</strong> — start lowering within 2 hours, reach target within 1 hour.</li>
-      <li><strong>Reverse the anticoagulant</strong> — the single most time-critical drug decision. <a href="#reversal">Reversal table →</a></li>
-      <li><strong>Neurosurgical consultation</strong> for cerebellar hemorrhage, hydrocephalus, intraventricular extension, or a lobar hematoma of 30–80 mL.</li>
-      <li><strong>Avoid early prognostication.</strong> Without a prior documented wish to limit care, hold off new DNAR orders and withdrawal of support until at least the second full hospital day; early DNAR orders are an independent predictor of death.</li>
-    </ol>
+    <ul style="margin:0">
+      <li><strong>Who to transfer.</strong> Clinical hydrocephalus → a center with neurosurgery <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span>. Supratentorial ICH ≥20 mL, intraventricular hemorrhage or infratentorial ICH → transfer can be useful <span class="cor cor-2a">COR 2a</span> <span class="loe">B-NR</span>. Stabilize airway, gas exchange and hemodynamics before the transfer, not during it <span class="cor cor-1">COR 1</span> <span class="loe">C-EO</span>.</li>
+      <li><strong>Where to admit.</strong> A stroke unit with a multidisciplinary team <span class="cor cor-1">COR 1</span> <span class="loe">A</span>; a neuro-ICU for those at high risk of early deterioration — moderate–severe ICH, IVH, hydrocephalus, infratentorial location, spot sign <span class="cor cor-2a">COR 2a</span> <span class="loe">B-NR</span>.</li>
+      <li><strong>Do not prognosticate early.</strong> Without a prior documented wish to limit care, postpone new DNAR orders and withdrawal of support for <strong>at least 48 hours</strong>. <a href="#ich-goals">Goals of care ↓</a></li>
+    </ul>
   </div>
 
   <h2>Blood pressure</h2>
   <div class="tablewrap"><table>
     <thead><tr><th>Situation</th><th>Target</th><th>Class</th></tr></thead>
     <tbody>
-      <tr><td>Mild–moderate ICH presenting with SBP 150–220</td><td>Acute lowering to a target of <strong>140</strong>, maintained in the range <strong>130–150</strong>, is safe and may be reasonable</td><td><span class="cor cor-2b">2b</span> <span class="loe">B-R</span></td></tr>
-      <tr><td>Timing</td><td>Initiate treatment <strong>within 2 h</strong> of onset and reach target <strong>within 1 h</strong></td><td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td></tr>
-      <tr><td>Delivery</td><td>Careful titration to smooth, sustained control — avoiding peaks and large variability in SBP — can be beneficial</td><td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td>Mild–moderate ICH with SBP &gt;150</td><td>Lowering SBP to <strong>&lt;130 is potentially harmful</strong></td><td><span class="cor cor-3h">3: Harm</span> <span class="loe">B-R</span></td></tr>
+      <tr><td>Any spontaneous ICH with SBP <strong>140–220</strong></td><td>SBP <strong>130–140 within 30–60 min</strong> of starting treatment. Greatest benefit with NIHSS &lt;20, hematoma &lt;30 mL, and treatment started as soon as possible — ideally within 6 h of onset</td><td><span class="cor cor-1">1</span> <span class="loe">A</span></td></tr>
+      <tr><td>Mild–moderate ICH with SBP <strong>&gt;220</strong></td><td>Slower titration to 130–140, or an initial relative reduction of <strong>&lt;30%</strong> (to about 160–180), to avoid kidney injury from a very rapid fall</td><td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td></tr>
+      <tr><td>Large hematoma (≥30 mL), NIHSS ≥20, or going to surgery, with SBP 140–220</td><td>Intensive lowering to 130–140 can be reasonable</td><td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td></tr>
+      <tr><td>Delivery</td><td>Smooth, sustained control over several days — avoiding peaks and large variability</td><td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td></tr>
     </tbody>
   </table></div>
-  <p class="src">Smooth and stable matters as much as the number: variability and overshoot are both associated with worse outcome.</p>
+  <p class="src">What changed from 2022: the target is now a 130–140 range at <span class="cor cor-1">COR 1</span> for all SBP 140–220, not a 2b "may be reasonable" for 150–220. The 2022 Class 3: Harm for SBP &lt;130 is not carried forward as a separate recommendation, but the floor of the range is deliberate — in ATACH-II, where achieved SBP was nearer 120, renal adverse events rose.</p>
 
   <div class="note note--ok">
     <div class="note__t">INTERACT3 — the bundle beats any single component</div>
-    <p style="margin-bottom:0">A stepped-wedge cluster-randomized trial across 121 hospitals in 10 countries (n=7036) tested a goal-directed care bundle: intensive SBP lowering to &lt;140, glucose control (6.1–7.8 mmol/L without diabetes, 7.8–10.0 with), temperature ≤37.5 °C, and reversal of warfarin to INR &lt;1.5, each within 1 hour. Poor functional outcome fell (common OR 0.86, 95% CI 0.76–0.97, P=0.015) with fewer serious adverse events (16.0% vs 20.1%). <em>Lancet</em> 2023;402:27–40. doi:10.1016/S0140-6736(23)00806-1</p>
+    <p style="margin-bottom:0">A stepped-wedge cluster-randomized trial across 121 hospitals in 10 countries (n=7036) tested a goal-directed care bundle: intensive SBP lowering to &lt;140, glucose control (6.1–7.8 mmol/L without diabetes, 7.8–10.0 with), temperature ≤37.5 °C, and reversal of warfarin to INR &lt;1.5, each within 1 hour. Poor functional outcome fell (common OR 0.86, 95% CI 0.76–0.97, P=0.015) with fewer serious adverse events (16.0% vs 20.1%). <em>Lancet</em> 2023;402:27–40. doi:10.1016/S0140-6736(23)00806-1. It is the basis of the 2026 <span class="cor cor-1">COR 1</span> bundle recommendation.</p>
   </div>
 
   <div class="note">
-    <div class="note__t">Prehospital BP lowering — INTERACT4 <span class="pill">post-guideline</span></div>
-    <p style="margin-bottom:0">In INTERACT4 (NEJM 2024), ambulance urapidil to SBP 130–140 before imaging improved outcome in the hemorrhage subgroup (OR for worse mRS 0.75, 95% CI 0.60–0.92) but worsened it in ischemic stroke (OR 1.30, 1.06–1.60). It supports starting BP control early <em>once the scan shows hemorrhage</em> — not treating undifferentiated stroke in the field, which remains <a href="#prehospital">COR 3: No Benefit</a>.</p>
+    <div class="note__t">Prehospital BP lowering — only once hemorrhage is diagnosed</div>
+    <p style="margin-bottom:0">In patients with <em>diagnosed</em> ICH (a mobile stroke unit scan, in practice) and SBP &gt;150, prehospital lowering to 130–140 within 30 min, started within 2 h of onset, may be reasonable <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>. In <em>undifferentiated</em> stroke it is not recommended <span class="cor cor-3n">COR 3: No Benefit</span> <span class="loe">B-R</span>. Both rest on INTERACT4: better outcome in hemorrhage (OR for worse mRS 0.75, 95% CI 0.60–0.92), worse in ischemic stroke (OR 1.30, 1.06–1.60). See <a href="#prehospital">Prehospital</a>.</p>
   </div>
 
-  <div class="note note--warn">
-    <div class="note__t">Recombinant factor VIIa — FASTEST was negative <span class="pill">post-guideline</span></div>
-    <p style="margin-bottom:0">The 2022 guideline calls rFVIIa's effect on function <em>unclear</em> <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>. FASTEST (Lancet 2026, n=626) gave 80 µg/kg within 2 h of onset to the population most likely to benefit and stopped for futility: hematoma growth fell by 3.7 mL, but 180-day mRS did not improve (common OR 1.09, 95% CI 0.79–1.51) and life-threatening thromboembolic events rose (15 vs 4; RR 3.41, 95% CI 1.14–10.15). It slows growth without improving outcome, and has no routine role in spontaneous ICH.</p>
-  </div>
+  <h2>Hemostatic drugs</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Drug</th><th>Guidance</th><th>Class</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Recombinant factor VIIa</strong></td><td>Effect on function is uncertain. FASTEST (Lancet 2026, n=626) gave 80 µg/kg within 2 h of onset and stopped for futility: growth fell by 3.7 mL, but 180-day mRS did not improve (common OR 1.09, 95% CI 0.79–1.51) and life-threatening thromboembolic events rose (15 vs 4; RR 3.41, 1.14–10.15). No routine role</td><td><span class="cor cor-2b">2b</span> <span class="loe">B-R</span></td></tr>
+      <tr><td><strong>Tranexamic acid</strong></td><td>Effect on function is uncertain</td><td><span class="cor cor-2b">2b</span> <span class="loe">B-R</span></td></tr>
+    </tbody>
+  </table></div>
 
-  <h2>Glucose, temperature, seizures, ICP, VTE</h2>
+  <h2>Imaging and cause</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Point</th><th>Guidance</th><th>Class</th></tr></thead>
+    <tbody>
+      <tr><td>Diagnosis</td><td>Rapid CT <span class="cor cor-1">1</span> <span class="loe">A</span>; MRI is a reasonable alternative and more sensitive for IVH <span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td><td></td></tr>
+      <tr><td>Expansion risk</td><td>CTA spot sign within the first hours, or NCCT expansion markers, to identify patients at risk <span class="cor cor-2a">2a</span> <span class="loe">B-NR</span>; serial NCCT in the first 24 h <span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td><td></td></tr>
+      <tr><td>Macrovascular cause</td><td>CTA (± venography) or MRA acutely to exclude a macrovascular cause or venous thrombosis <span class="cor cor-2a">2a</span> <span class="loe">C-LD</span>. If CTA/MRA suggests one, catheter angiography as soon as possible <span class="cor cor-1">1</span> <span class="loe">C-LD</span></td><td></td></tr>
+      <tr><td><strong>On an anti-amyloid antibody</strong> (lecanemab, donanemab)</td><td><strong>New in 2026.</strong> MRI with GRE/SWI to identify ARIA — these drugs significantly raise the risk of ARIA-H</td><td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Inpatient care</h2>
   <div class="tablewrap"><table>
     <thead><tr><th>Domain</th><th>Guidance</th><th>Class</th></tr></thead>
     <tbody>
-      <tr><td>Glucose</td><td>Monitor and treat hypoglycemia <span class="cor cor-1">1</span>; treat moderate–severe hyperglycemia &gt;180–200 mg/dL <span class="cor cor-2a">2a</span></td><td><span class="loe">C-LD</span></td></tr>
-      <tr><td>Temperature</td><td>Avoid elevated temperatures; efficacy of therapeutic hypothermia unclear</td><td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td></tr>
-      <tr><td>Clinical or electrographic seizures</td><td>Antiseizure medication is recommended</td><td><span class="cor cor-1">1</span> <span class="loe">C-LD / C-EO</span></td></tr>
-      <tr><td>Seizure prophylaxis without seizures</td><td>Not beneficial</td><td><span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td>Raised ICP</td><td>Bolus hyperosmolar therapy may be considered for transiently reducing ICP <span class="cor cor-2b">2b</span> <span class="loe">C-LD</span>; <em>prophylactic</em> hyperosmolar therapy is not well established <span class="cor cor-2b">2b</span> <span class="loe">B-NR</span></td><td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td></tr>
-      <tr><td>Corticosteroids for raised ICP</td><td><strong>Should not be administered.</strong> A strong recommendation against, not an absence of evidence</td><td><span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-R</span></td></tr>
-      <tr><td>VTE — mechanical</td><td><strong>Intermittent pneumatic compression starting on the day of diagnosis</strong>, in non-ambulatory patients. Graduated compression stockings alone are <em>not</em> beneficial <span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-R</span></td><td><span class="cor cor-1">1</span> <span class="loe">B-R</span></td></tr>
-      <tr><td>VTE — pharmacological</td><td>Low-dose UFH or LMWH is useful in non-ambulatory patients <span class="cor cor-2a">2a</span> <span class="loe">C-LD</span>; starting it at <strong>24–48 h</strong> from onset may be reasonable</td><td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td></tr>
+      <tr><td>Glucose</td><td>Monitor, and treat or prevent hypoglycemia <span class="cor cor-1">1</span>; treat moderate–severe hyperglycemia &gt;180–200 mg/dL <span class="cor cor-2a">2a</span></td><td><span class="loe">C-LD</span></td></tr>
+      <tr><td>Temperature</td><td>Pharmacologically treating fever may be reasonable <span class="cor cor-2b">2b</span> <span class="loe">C-LD</span>; therapeutic hypothermia is of uncertain use <span class="cor cor-2b">2b</span> <span class="loe">C-LD</span>. <strong>Prophylactic fever prevention with a surface cooling device is not recommended</strong></td><td><span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-NR</span></td></tr>
+      <tr><td>Seizures</td><td>Treat clinical or electrographic seizures <span class="cor cor-1">1</span> <span class="loe">C-LD / C-EO</span>. Continuous EEG for unexplained or fluctuating mental status <span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td><td><span class="cor cor-1">1</span></td></tr>
+      <tr><td>Seizure prophylaxis</td><td><strong>Not beneficial</strong> without seizures or high-risk EEG patterns, and may worsen outcome <span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-R</span>. <strong>New:</strong> with high-risk EEG patterns (rhythmic or periodic) or a medium–high 2HELPS2B score, prophylaxis may be reasonable</td><td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td></tr>
+      <tr><td>Raised ICP</td><td>Ventricular drainage for hydrocephalus with reduced consciousness <span class="cor cor-1">1</span> <span class="loe">B-NR</span>. ICP monitoring might be considered with reduced consciousness <span class="cor cor-2b">2b</span> <span class="loe">B-NR</span>. Bolus hyperosmolar therapy may transiently reduce ICP <span class="cor cor-2b">2b</span> <span class="loe">C-LD</span>; <em>prophylactic</em> hyperosmolar therapy is not well established <span class="cor cor-2b">2b</span> <span class="loe">B-NR</span></td><td></td></tr>
+      <tr><td>Corticosteroids for raised ICP</td><td><strong>Should not be administered.</strong> A recommendation against, not an absence of evidence</td><td><span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-R</span></td></tr>
+      <tr><td>VTE — mechanical</td><td><strong>Intermittent pneumatic compression from the day of diagnosis</strong> in non-ambulatory patients. Graduated compression stockings alone are <em>not</em> beneficial <span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-R</span></td><td><span class="cor cor-1">1</span> <span class="loe">B-R</span></td></tr>
+      <tr><td>VTE — pharmacological</td><td>Low-dose UFH or LMWH is reasonable in non-ambulatory patients <span class="cor cor-2a">2a</span> <span class="loe">C-LD</span>; starting it at <strong>24–48 h</strong> from onset may be reasonable</td><td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td></tr>
+      <tr><td>VTE — treatment</td><td>Proximal DVT, not yet a candidate for anticoagulation: a retrievable filter as a bridge <span class="cor cor-2a">2a</span> <span class="loe">C-LD</span>. Delaying therapeutic UFH/LMWH for 1–2 weeks after the ICH, and escalating stepwise rather than starting at full dose, might be considered <span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td><td></td></tr>
+      <tr><td>Dysphagia</td><td>Formal screen before any oral intake</td><td><span class="cor cor-1">1</span> <span class="loe">B-NR</span></td></tr>
+      <tr><td>Ventilated patients <span class="pill">new</span></td><td>Expected ventilation &gt;48 h: one IV dose of ceftriaxone within 12 h of intubation may reduce early ventilator-associated pneumonia <span class="cor cor-2b">2b</span> <span class="loe">B-NR</span>. Early tracheostomy (≤5 days) does not reduce mortality or improve function <span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-NR</span></td><td></td></tr>
+      <tr><td>Anemia <span class="pill">new</span></td><td>No active bleeding: transfusing to Hb <strong>≥9 g/dL</strong> rather than ≥7 may be reasonable to improve function</td><td><span class="cor cor-2b">2b</span> <span class="loe">B-NR</span></td></tr>
     </tbody>
   </table></div>
 
   <h2>Surgery</h2>
+  <p>The headline change of 2026: for the right <strong>lobar</strong> hemorrhage, evacuation is now a <span class="cor cor-1">COR 1</span> recommendation for function — not just a mortality measure.</p>
   <div class="tablewrap"><table>
     <thead><tr><th>Situation</th><th>Guidance</th></tr></thead>
     <tbody>
-      <tr><td><strong>Cerebellar hemorrhage</strong> with neurological deterioration, brainstem compression, hydrocephalus, <strong>or volume ≥15 mL</strong></td><td>Immediate surgical evacuation, with or without EVD, is recommended <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span>. This is the clearest surgical indication in ICH. Note the volume criterion stands on its own — a cerebellar hematoma of 15 mL or more qualifies before any deterioration is seen</td></tr>
-      <tr><td><strong>Hydrocephalus</strong> with decreased level of consciousness</td><td>Ventricular drainage is recommended <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span>. With large IVH and impaired consciousness, EVD is recommended over medical management alone <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td><strong>Supratentorial ICH &gt;20–30 mL</strong> with GCS 5–12</td><td>Minimally invasive evacuation — endoscopic or stereotactic aspiration, with or without a thrombolytic — <strong>can be useful to reduce mortality</strong> compared with medical management <span class="cor cor-2a">COR 2a</span> <span class="loe">B-R</span>. Its effect on <em>functional</em> outcome is uncertain <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>. This is the strongest supratentorial evacuation recommendation in the guideline, and it is a mortality claim, not a function claim</td></tr>
-      <tr><td><strong>Craniotomy</strong> for supratentorial ICH</td><td>Usefulness for improving function or mortality is uncertain <span class="cor cor-2b">COR 2b</span> <span class="loe">A</span>. In a deteriorating patient it might be considered as a lifesaving measure <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span></td></tr>
-      <tr><td><strong>Intraventricular extension or infratentorial ICH</strong></td><td>Transfer to a center with neurosurgical capability may be considered <span class="cor cor-2b">COR 2b</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td><strong>Lobar hematoma 30–80 mL</strong> within 24 h of last known well</td><td><strong>ENRICH</strong> (NEJM 2024, n=300): minimally invasive trans-sulcal parafascicular evacuation improved the utility-weighted mRS at 180 days (0.458 vs 0.374; posterior probability of superiority 0.981). The benefit was confined to <strong>lobar</strong> hemorrhages (difference 0.127) with no signal in anterior basal ganglia (−0.013). 30-day mortality 9.3% vs 18.0%; postoperative rebleeding with deterioration in 3.3%. doi:10.1056/NEJMoa2404603 — postdates the 2022 guideline</td></tr>
-      <tr><td><strong>Deep / basal ganglia hemorrhage</strong></td><td>No trial has shown functional benefit from evacuation, including the basal ganglia stratum of ENRICH</td></tr>
-      <tr><td><strong>Severe deep (basal ganglia or thalamic) ICH</strong>, age 18–75</td><td><strong>SWITCH</strong> (Lancet 2024;403:2395, n=201, 42 European centers): decompressive craniectomy <em>without</em> clot evacuation plus best medical care, versus medical care alone. mRS 5–6 at 180 days 44% vs 58% (absolute reduction 13%, 95% CI 0–26, P=0.057) — a signal, not proof, and survival was often with severe disability in both arms. Stopped early when funding ran out. It does not apply to lobar or infratentorial hemorrhage. doi:10.1016/S0140-6736(24)00702-5 — postdates the 2022 guideline</td></tr>
+      <tr><td><strong>Cerebellar hemorrhage</strong> with neurological deterioration, brainstem compression, hydrocephalus, <strong>or volume ≥15 mL</strong></td><td>Urgent surgical removal, with or without EVD, is recommended over medical management to reduce mortality <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span>. The volume criterion stands on its own — a cerebellar hematoma of 15 mL or more qualifies before any deterioration is seen</td></tr>
+      <tr><td><strong>Lobar ICH 30–80 mL</strong>, GCS 5–14, moderate–severe deficit, prestroke mRS 0–1, age &lt;80</td><td><strong>Minimally invasive evacuation within 24–48 h</strong> of onset is recommended to improve functional outcome <span class="cor cor-1">COR 1</span> <span class="loe">B-R</span>. Stereotactically guided <strong>craniotomy within 24 h</strong> is recommended for the same group <span class="cor cor-1">COR 1</span> <span class="loe">B-R</span>. Mainly ENRICH (NEJM 2024, n=300): utility-weighted mRS 0.458 vs 0.374 at 180 days, benefit confined to lobar hemorrhage, 30-day mortality 9.3% vs 18.0%. <strong>Transfer early</strong> — the window is short</td></tr>
+      <tr><td><strong>Supratentorial ICH 30–80 mL</strong>, GCS 5–14, age &lt;80 (lobar or deep)</td><td>Minimally invasive evacuation within 24–48 h, with or without a thrombolytic, can be useful to reduce <em>mortality</em> <span class="cor cor-2a">COR 2a</span> <span class="loe">B-R</span>. If evacuating a hematoma &gt;20–30 mL at all, choose minimally invasive over conventional craniotomy <span class="cor cor-2a">COR 2a</span> <span class="loe">B-R</span></td></tr>
+      <tr><td><strong>Deep (basal ganglia or thalamic) ICH</strong></td><td>Benefit of minimally invasive evacuation for function is uncertain <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>; so is craniotomy for function or mortality <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>. No trial has shown functional benefit, including the basal ganglia stratum of ENRICH</td></tr>
+      <tr><td><strong>Severe deep ICH 30–100 mL</strong>, age &lt;75, GCS 8–13, NIHSS 10–30</td><td>Decompressive craniectomy <em>without</em> clot removal within 72 h might be considered to reduce mortality <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>. This is SWITCH (Lancet 2024, n=201): mRS 5–6 at 180 days 44% vs 58% (absolute reduction 13%, 95% CI 0–26, P=0.057) — a signal, stopped early, with survival often at severe disability</td></tr>
+      <tr><td><strong>Conventional craniotomy</strong>, lobar ICH outside the COR 1 group or without stereotactic guidance</td><td>Benefit on function <span class="cor cor-2b">COR 2b</span> <span class="loe">A</span> and on mortality <span class="cor cor-2b">COR 2b</span> <span class="loe">A</span> is uncertain. Lobar ICH &lt;100 mL, GCS &gt;7, deteriorating, operable within 48 h: might be considered as a lifesaving measure <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>. Adding decompressive craniectomy to a craniotomy for a stable 30–80 mL hematoma is of uncertain benefit <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span></td></tr>
+      <tr><td><strong>Hydrocephalus / intraventricular hemorrhage</strong></td><td>Ventricular drainage for hydrocephalus with decreased consciousness <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span>; with large IVH and impaired consciousness, EVD over medical management to reduce mortality <span class="cor cor-1">COR 1</span> <span class="loe">B-NR</span>. With a small parenchymal hematoma (&lt;30 mL) needing an EVD, intraventricular alteplase through the EVD is reasonable to reduce mortality <span class="cor cor-2a">COR 2a</span> <span class="loe">B-R</span>; its effect on function is less certain <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>. Active ventricular lavage is of uncertain benefit <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span></td></tr>
     </tbody>
   </table></div>
 
-  <h2>Severity scoring and goals of care</h2>
+  <h2 id="ich-goals">Severity scoring and goals of care</h2>
   <div class="tablewrap"><table>
     <thead><tr><th>Point</th><th>Recommendation</th><th>Class</th></tr></thead>
     <tbody>
       <tr><td><strong>Score the hemorrhage</strong></td><td>A baseline measure of overall severity is recommended as part of the initial evaluation</td><td><span class="cor cor-1">1</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td><strong>Do not prognosticate from it</strong></td><td>A baseline severity score <strong>should not be used as the sole basis</strong> for forecasting individual prognosis or for limiting life-sustaining treatment</td><td><span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td><strong>Postpone new DNAR orders</strong></td><td>Where there is no pre-existing documented request to limit life-sustaining therapy, aggressive care, including postponing new DNAR orders or withdrawal of support until at least the second full hospital day, is reasonable</td><td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td><strong>DNAR is not comfort-only</strong></td><td>In a patient who does have DNAR status, <strong>limiting other medical and surgical interventions</strong> — unless the patient or surrogate explicitly specified it — <strong>is associated with harm</strong>. DNAR means do not attempt resuscitation, and nothing else</td><td><span class="cor cor-3h">3: Harm</span> <span class="loe">B-NR</span></td></tr>
-      <tr><td><strong>Shared decision-making</strong></td><td>Where the patient cannot fully participate, a shared model between surrogates and clinicians is reasonable</td><td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td></tr>
+      <tr><td><strong>Use it to talk, not to predict</strong></td><td>A baseline score might give a general framework for talking with the patient and family <span class="cor cor-2b">2b</span> <span class="loe">B-NR</span>. Prognosis should weigh what the score misses — response to treatment, trajectory over repeated examinations, imaging and clinical biomarkers, frailty, comorbidity <span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td><td></td></tr>
+      <tr><td><strong>Never the sole basis</strong></td><td>A baseline severity score <strong>should not be used as the sole basis</strong> for forecasting individual prognosis or for limiting life-sustaining treatment</td><td><span class="cor cor-3n">3: No Benefit</span> <span class="loe">B-NR</span></td></tr>
+      <tr><td><strong>Postpone new DNAR orders</strong></td><td>Without a pre-existing documented request to limit care, aggressive initial care — postponing new DNAR orders or withdrawal of support for <strong>a minimum of 48 hours</strong> — is reasonable <span class="cor cor-2a">2a</span> <span class="loe">B-NR</span>. Continuing until team and family agree further treatment no longer fits the patient's values may be reasonable <span class="cor cor-2b">2b</span> <span class="loe">B-NR</span></td><td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td></tr>
+      <tr><td><strong>DNAR is not comfort-only</strong></td><td>DNAR applies to resuscitation only. Using it to limit other medical and surgical care — unless the patient or surrogate explicitly asked for that — <strong>is associated with higher mortality</strong></td><td><span class="cor cor-3h">3: Harm</span> <span class="loe">B-NR</span></td></tr>
+      <tr><td><strong>Shared decision-making</strong></td><td>Where the patient cannot fully participate, a structured shared model between surrogates and physicians is reasonable</td><td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td></tr>
     </tbody>
   </table></div>
 
   <h2>ICH score</h2>
-  <p>A 0–6 point severity score derived by Hemphill et al (2001) that predicts 30-day mortality. Use it to communicate severity and structure a family conversation — <strong>not</strong> to justify limiting care in the first 24 hours. <a href="#ichscore">Open the calculator →</a></p>
+  <p>A 0–6 point severity score derived by Hemphill et al (2001) that predicts 30-day mortality. Use it to communicate severity and structure a family conversation — <strong>not</strong> to justify limiting care in the first 48 hours. <a href="#ichscore">Open the calculator →</a></p>
 
-  <p class="src">2022 AHA/ASA ICH guideline (doi:10.1161/STR.0000000000000407), sections 5.1–5.5 and 6; INTERACT3; INTERACT4; ENRICH; SWITCH. Classes verified against the published document.</p>
+  <h2>After the acute phase</h2>
+  <p>ICH survivors carry a raised risk of <em>ischemic</em> stroke and major cardiovascular events, not only of rebleeding — the 2026 guideline asks that both be weighed <span class="cor cor-2a">COR 2a</span> <span class="loe">B-NR</span>. Lobar location, APOE ε2/ε4, lobar microbleeds and disseminated cortical superficial siderosis point to rebleeding; atrial fibrillation, diabetes, prior ischemic stroke, and nonlobar location point to ischemic events.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Decision</th><th>Guidance</th><th>Class</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Blood pressure</strong></td><td>Intensive long-term control <span class="cor cor-1">1</span> <span class="loe">A</span>, to &lt;130/80 <span class="cor cor-2a">2a</span> <span class="loe">B-NR</span>. If SBP stays 130–160, add a <strong>single-pill low-dose triple combination</strong> (TRIDENT: telmisartan 20 mg, amlodipine 2.5 mg, indapamide 1.25 mg — recurrent stroke 4.6% vs 7.4%, HR 0.61). Watch creatinine</td><td><span class="cor cor-1">1</span> <span class="loe">B-R</span></td></tr>
+      <tr><td><strong>Antiplatelet</strong> with an indication</td><td>Restarting after an antithrombotic-associated ICH may be reasonable to prevent cardiovascular events — reasonably safe, net benefit uncertain</td><td><span class="cor cor-2b">2b</span> <span class="loe">B-R</span></td></tr>
+      <tr><td><strong>Nonvalvular AF</strong></td><td>A DOAC might be considered to reduce ischemic events, but the extra hemorrhagic risk leaves the net effect uncertain, overall and in subgroups. Shared decision-making. The ENRICH-AF monitoring committee stopped enrolling CAA-associated lobar ICH on safety grounds</td><td><span class="cor cor-2b">2b</span> <span class="loe">B-R</span></td></tr>
+      <tr><td>Left atrial appendage closure</td><td>Effectiveness versus a DOAC is not well established</td><td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td></tr>
+      <tr><td><strong>Mechanical valve or LVAD</strong></td><td>Resume anticoagulation early, <strong>6–14 days</strong> after the ICH</td><td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <p class="src">2026 AHA/ASA spontaneous ICH guideline (doi:10.1161/STR.0000000000000541), sections 2–8. Classes transcribed from its recommendation tables. Trial figures from the primary reports: INTERACT3, INTERACT4, FASTEST, ENRICH, SWITCH, TRIDENT.</p>
 </section>
 
 <!-- ================================================================= REVERSAL -->
 <section class="section" id="reversal" data-title="Anticoagulation reversal">
   <h1>Anticoagulation reversal in intracranial hemorrhage</h1>
-  <p class="lede">Establish the agent and the time of the last dose first. That pair determines everything below.</p>
+  <p class="lede">Stop the anticoagulant and reverse it as soon as possible, tailored to the agent and the residual effect <span class="cor cor-1">COR 1</span> <span class="loe">C-LD</span> — start <strong>within 60 minutes of arrival</strong> <span class="cor cor-2a">COR 2a</span> <span class="loe">C-LD</span>. Give it on the agent and the time of the last dose; do not wait for coagulation results.</p>
 
   <div class="card">
     <h3 style="margin-top:0">Reversal picker</h3>
@@ -1971,31 +2013,37 @@
     <tbody>
       <tr>
         <td><strong>Warfarin / VKA</strong><br><small>INR ≥2.0</small></td>
-        <td><strong>4-factor PCC</strong> (25–50 units/kg, INR-based per product label) plus <strong>vitamin K 10 mg IV</strong></td>
-        <td>Vitamin K should be given <em>directly after</em> factor replacement <span class="cor cor-1">COR 1</span> <span class="loe">C-LD</span> — PCC works in minutes, vitamin K sustains the correction for hours. Give both</td>
+        <td><strong>4-factor PCC</strong> in preference to plasma (25–50 units/kg, INR-based per product label) plus <strong>vitamin K 10 mg IV</strong></td>
+        <td>Vitamin K once, <em>directly after</em> factor replacement <span class="cor cor-1">COR 1</span> <span class="loe">C-LD</span> — PCC works in minutes, vitamin K sustains the correction. Give both. <strong>INR 1.3–1.9:</strong> PCC may be reasonable <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span></td>
         <td><span class="cor cor-1">1</span> <span class="loe">B-R</span></td>
       </tr>
       <tr>
         <td><strong>Dabigatran</strong></td>
         <td><strong>Idarucizumab</strong> 5 g IV (2 × 2.5 g)</td>
-        <td>Activated PCC or PCC may be considered if idarucizumab is unavailable <span class="cor cor-2b">COR 2b</span>. Dabigatran is dialyzable</td>
+        <td>If idarucizumab is unavailable: 4-factor PCC or activated PCC <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>, or renal replacement therapy to lower the level <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span></td>
         <td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td>
       </tr>
       <tr>
         <td><strong>Apixaban, rivaroxaban, edoxaban</strong></td>
-        <td><strong>Andexanet alfa</strong><br><small>Low dose: 400 mg bolus, then 480 mg over 2 h — if last dose ≥8 h earlier, or apixaban ≤5 mg / rivaroxaban ≤10 mg. High dose: 800 mg bolus, then 960 mg over 2 h — otherwise or if dose/timing unknown (product label)</small></td>
-        <td>4-factor or activated PCC may be considered if andexanet is unavailable <span class="cor cor-2b">COR 2b</span> <span class="loe">B-NR</span>. ANNEXA-I enrolled within 15 h of the last dose</td>
-        <td><span class="cor cor-2a">2a</span> <span class="loe">B-NR</span></td>
+        <td><strong>4-factor PCC</strong> or activated PCC</td>
+        <td>4-factor PCC has more observational support and is more widely available. Healthy-volunteer reversal used 37.5–50 IU/kg. <strong>Andexanet alfa</strong> carries no recommendation — see below</td>
+        <td><span class="cor cor-2b">2b</span> <span class="loe">B-NR</span></td>
+      </tr>
+      <tr>
+        <td><strong>Any DOAC</strong> taken within the last few hours</td>
+        <td><strong>Activated charcoal</strong></td>
+        <td>May be reasonable to block further absorption</td>
+        <td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td>
       </tr>
       <tr>
         <td><strong>Unfractionated heparin</strong></td>
-        <td><strong>Protamine sulfate</strong></td>
+        <td><strong>Protamine sulfate</strong> IV</td>
         <td>Reasonable for reversal</td>
         <td><span class="cor cor-2a">2a</span> <span class="loe">C-LD</span></td>
       </tr>
       <tr>
         <td><strong>LMWH</strong></td>
-        <td>Protamine — partial reversal only</td>
+        <td>Protamine IV — partial reversal only</td>
         <td>May be considered; protamine neutralizes anti-IIa but only partially neutralizes anti-Xa activity</td>
         <td><span class="cor cor-2b">2b</span> <span class="loe">C-LD</span></td>
       </tr>
@@ -2011,28 +2059,32 @@
   <h2>Antiplatelet-associated ICH</h2>
   <div class="note note--danger">
     <div class="note__t">Do not transfuse platelets reflexively</div>
-    <p>In aspirin-treated ICH <em>not</em> undergoing emergency neurosurgery, <strong>platelet transfusion is potentially harmful and should not be administered</strong> <span class="cor cor-3h">COR 3: Harm</span> <span class="loe">B-R</span> — the PATCH trial found worse outcomes with transfusion.</p>
-    <p style="margin-bottom:0">Where emergency neurosurgery is planned, platelet transfusion <em>might</em> be considered to reduce postoperative bleeding <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>. The effectiveness of desmopressin is uncertain <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p>
+    <p>In antiplatelet-associated ICH <em>not</em> going to emergency surgery, <strong>platelet transfusion is potentially harmful and should not be administered</strong> <span class="cor cor-3h">COR 3: Harm</span> <span class="loe">B-R</span> — the PATCH trial found worse outcomes with transfusion.</p>
+    <p style="margin-bottom:0">Where emergency neurosurgery is planned in an aspirin-treated patient, platelet transfusion <em>might</em> be considered to reduce postoperative bleeding and mortality <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>. Desmopressin, with or without platelets, is of uncertain effectiveness <span class="cor cor-2b">COR 2b</span> <span class="loe">C-LD</span>.</p>
   </div>
 
-  <h2>Andexanet alfa: what ANNEXA-I showed</h2>
+  <h2>Andexanet alfa: why it dropped out</h2>
+  <div class="note note--warn">
+    <div class="note__t">No 2026 recommendation, and off the US market</div>
+    <p style="margin-bottom:0">The 2022 guideline gave andexanet <span class="cor cor-2a">COR 2a</span>. In December 2025 the FDA issued a safety communication that its risks may outweigh its benefits, and the manufacturer withdrew it from the US market; AHA policy does not allow recommendations for therapies without current FDA approval, so the 2026 guideline excludes it. It may remain available elsewhere — where it is, the decision rests on ANNEXA-I.</p>
+  </div>
   <div class="card">
-    <p>530 patients with intracerebral hemorrhage who had taken a factor Xa inhibitor within 15 hours, randomized to andexanet or usual care (85.5% of the usual-care arm received PCC).</p>
+    <p>ANNEXA-I: 530 patients with intracerebral hemorrhage who had taken a factor Xa inhibitor within 15 hours, randomized to andexanet or usual care (85.5% of the usual-care arm received PCC).</p>
     <ul>
       <li><strong>Hemostatic efficacy</strong> 67.0% vs 53.1% (adjusted difference 13.4 points, 95% CI 4.6–22.2, P=0.003)</li>
       <li>Median reduction in anti-Xa activity 94.5% vs 26.9% (P&lt;0.001)</li>
       <li><strong>Thrombotic events 10.3% vs 5.6%</strong> (difference 4.6 points, 95% CI 0.1–9.2, P=0.048) — <strong>ischemic stroke 6.5% vs 1.5%</strong></li>
       <li><strong>No appreciable difference</strong> in modified Rankin score or 30-day death</li>
     </ul>
-    <p style="margin-bottom:0">Andexanet controls the hematoma better than usual care, at the cost of a real thrombotic signal, and without a demonstrated functional benefit. That trade-off belongs in the decision, not underneath it. NEJM 2024;390:1745–55. doi:10.1056/NEJMoa2313040</p>
+    <p style="margin-bottom:0">Better hematoma control, a real thrombotic cost, and no demonstrated functional benefit. NEJM 2024;390:1745–55. doi:10.1056/NEJMoa2313040</p>
   </div>
 
   <div class="note">
     <div class="note__t">Restarting anticoagulation afterwards</div>
-    <p style="margin-bottom:0">A separate decision, made days later, weighing the indication (mechanical valve &gt; AF), the ICH location (lobar and probable amyloid angiopathy carry higher rebleeding risk than deep hypertensive ICH), and the patient's overall trajectory. Involve stroke neurology and cardiology.</p>
+    <p style="margin-bottom:0">A separate decision, made days later. Mechanical valve or LVAD: resume at 6–14 days <span class="cor cor-2a">COR 2a</span> <span class="loe">C-LD</span>. Nonvalvular AF: a DOAC might be considered, net effect uncertain <span class="cor cor-2b">COR 2b</span> <span class="loe">B-R</span>. <a href="#ich">After the acute phase →</a></p>
   </div>
 
-  <p class="src">2022 AHA/ASA ICH guideline; ANNEXA-I doi:10.1056/NEJMoa2313040. Confirm all doses against your local formulary and pharmacy protocol before administration.</p>
+  <p class="src">2026 AHA/ASA spontaneous ICH guideline, sections 4.2 and 8.1.3; ANNEXA-I doi:10.1056/NEJMoa2313040. Confirm all doses against your local formulary and pharmacy protocol before administration.</p>
 </section>
 
 <!-- ==================================================================== NIHSS -->
@@ -2474,7 +2526,7 @@
     </div>
     <div class="note note--danger" style="margin-bottom:0">
       <div class="note__t">Use it to describe, not to decide</div>
-      <p style="margin-bottom:0">Mortality figures come from a small single-center derivation cohort in which many patients had care withdrawn — the prediction is partly self-fulfilling. The ICH score should not be used to justify limiting treatment in the first 24 hours.</p>
+      <p style="margin-bottom:0">Mortality figures come from a small single-center derivation cohort in which many patients had care withdrawn — the prediction is partly self-fulfilling. The 2026 ICH guideline is explicit that a baseline score should never be the sole basis for forecasting an individual's outcome or for limiting treatment <span class="cor cor-3n">COR 3: No Benefit</span> <span class="loe">B-NR</span>.</p>
     </div>
   </div>
 
@@ -2595,9 +2647,9 @@
       <tr><td><strong>PRESTO</strong></td><td>Prehospital scales</td><td>8 LVO scales, n=1039, Netherlands</td><td>AUC 0.72–0.83 for anterior LVO detection</td></tr>
       <tr><td><strong>DIRECT ANGIO</strong><br><small>Lancet Neurol 2026 · post-guideline</small></td><td>Systems of care</td><td>Direct to angio suite vs conventional imaging, severe deficit suggestive of LVO ≤5 h, n=115, France</td><td>Stopped early for safety: sICH 15% vs 0%, adjusted OR 11.0 (1.28–1406). mRS 0–2 36% vs 42%. doi:10.1016/S1474-4422(26)00056-6</td></tr>
       <tr><td><strong>INTERACT3</strong><br><small>Lancet 2023;402:27</small></td><td>ICH</td><td>Care bundle, 121 hospitals, 10 countries, n=7036</td><td>Poor outcome reduced, common OR 0.86 (0.76–0.97), P=0.015. Fewer serious adverse events. doi:10.1016/S0140-6736(23)00806-1</td></tr>
-      <tr><td><strong>FASTEST</strong><br><small>Lancet 2026 · post-guideline</small></td><td>ICH hemostasis</td><td>rFVIIa 80 µg/kg within 2 h of onset, ICH 2–60 mL, age 18–80, n=626</td><td>Stopped for futility: 180-day mRS common OR 1.09 (0.79–1.51). Growth reduced 3.7 mL; life-threatening thromboembolism RR 3.41 (1.14–10.15). doi:10.1016/S0140-6736(26)00097-8</td></tr>
-      <tr><td><strong>TRIDENT</strong><br><small>NEJM 2026 · post-guideline</small></td><td>ICH secondary prevention</td><td>Prior ICH, SBP 130–160, low-dose telmisartan/amlodipine/indapamide single pill vs placebo, n=1670</td><td>Recurrent stroke 4.6% vs 7.4%, HR 0.61 (0.41–0.92), P=0.02; SBP 127 vs 138 mmHg. doi:10.1056/NEJMoa2515043</td></tr>
-      <tr><td><strong>ANNEXA-I</strong><br><small>NEJM 2024;390:1745</small></td><td>ICH reversal</td><td>FXa-inhibitor-associated ICH within 15 h, n=530</td><td>Hemostatic efficacy 67.0% vs 53.1% (P=0.003); thrombotic events 10.3% vs 5.6% (P=0.048), ischemic stroke 6.5% vs 1.5%; no difference in mRS or 30-day death. doi:10.1056/NEJMoa2313040</td></tr>
+      <tr><td><strong>FASTEST</strong><br><small>Lancet 2026;407:773</small></td><td>ICH hemostasis</td><td>rFVIIa 80 µg/kg within 2 h of onset, ICH 2–60 mL, age 18–80, n=626</td><td>Stopped for futility: 180-day mRS common OR 1.09 (0.79–1.51). Growth reduced 3.7 mL; life-threatening thromboembolism RR 3.41 (1.14–10.15). doi:10.1016/S0140-6736(26)00097-8</td></tr>
+      <tr><td><strong>TRIDENT</strong><br><small>NEJM 2026;394:1571</small></td><td>ICH secondary prevention</td><td>Prior ICH, SBP 130–160, low-dose telmisartan/amlodipine/indapamide single pill vs placebo, n=1670</td><td>Recurrent stroke 4.6% vs 7.4%, HR 0.61 (0.41–0.92), P=0.02; SBP 127 vs 138 mmHg. doi:10.1056/NEJMoa2515043</td></tr>
+      <tr><td><strong>ANNEXA-I</strong><br><small>NEJM 2024;390:1745</small></td><td>ICH reversal</td><td>FXa-inhibitor-associated ICH within 15 h, n=530</td><td>Hemostatic efficacy 67.0% vs 53.1% (P=0.003); thrombotic events 10.3% vs 5.6% (P=0.048), ischemic stroke 6.5% vs 1.5%; no difference in mRS or 30-day death. Andexanet withdrawn from the US market in December 2025; no recommendation in the 2026 ICH guideline. doi:10.1056/NEJMoa2313040</td></tr>
       <tr><td><strong>SWITCH</strong><br><small>Lancet 2024;403:2395</small></td><td>ICH surgery</td><td>Severe deep ICH, age 18–75, decompressive craniectomy + medical care vs medical care, n=201, Europe</td><td>mRS 5–6 at 180 days 44% vs 58%, absolute difference 13% (0–26), P=0.057. Stopped early. doi:10.1016/S0140-6736(24)00702-5</td></tr>
       <tr><td><strong>ENRICH</strong><br><small>NEJM 2024;390:1277</small></td><td>ICH surgery</td><td>Lobar or anterior basal ganglia ICH 30–80 mL within 24 h, n=300</td><td>Utility-weighted mRS at 180 days 0.458 vs 0.374, posterior probability 0.981. Benefit confined to lobar. 30-day death 9.3% vs 18.0%. doi:10.1056/NEJMoa2404603</td></tr>
       <tr><td><strong>CADISS</strong><br><small>Lancet Neurol 2015</small></td><td>Dissection</td><td>Cervical artery dissection, n=250, antiplatelet vs VKA × 3 months</td><td>Ischemic stroke 3/126 vs 1/124 — no difference, few events; 20% of diagnoses unconfirmed centrally</td></tr>
@@ -2682,7 +2734,7 @@
   <h2>Primary sources</h2>
   <ul>
     <li>Prabhakaran S, Gonzalez NR, Zachrison KS, et al. <strong>2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association.</strong> <em>Stroke.</em> 2026;57. <a href="https://doi.org/10.1161/STR.0000000000000513" rel="noopener">doi:10.1161/STR.0000000000000513</a></li>
-    <li>Greenberg SM, Ziai WC, Cordonnier C, et al. <strong>2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage.</strong> <em>Stroke.</em> 2022;53:e282–e361. <a href="https://doi.org/10.1161/STR.0000000000000407" rel="noopener">doi:10.1161/STR.0000000000000407</a></li>
+    <li>Ziai WC, Sheth KN, Mack WJ, et al. <strong>2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association.</strong> <em>Stroke.</em> 2026. <a href="https://doi.org/10.1161/STR.0000000000000541" rel="noopener">doi:10.1161/STR.0000000000000541</a> — replaces the 2022 ICH guideline (doi:10.1161/STR.0000000000000407).</li>
     <li>Liu C, Abdalkader M, Sang H, et al. <strong>Endovascular thrombectomy for large ischemic core stroke: a systematic review and meta-analysis.</strong> <em>Neurology.</em> 2025;104:e213443. <a href="https://doi.org/10.1212/WNL.0000000000213443" rel="noopener">doi:10.1212/WNL.0000000000213443</a></li>
     <li>Ma G, Mo R, Zuo Y, et al. <strong>Tenecteplase for acute non–large vessel occlusion 4.5 to 24 hours after ischemic stroke: the OPTION randomized clinical trial.</strong> <em>JAMA.</em> 2026. <a href="https://doi.org/10.1001/jama.2026.0210" rel="noopener">doi:10.1001/jama.2026.0210</a></li>
     <li>Zhou Y, He Y, Campbell BCV, et al. <strong>Alteplase for acute ischemic stroke at 4.5 to 24 hours: the HOPE randomized clinical trial.</strong> <em>JAMA.</em> 2025;334:788–797. <a href="https://doi.org/10.1001/jama.2025.12063" rel="noopener">doi:10.1001/jama.2025.12063</a></li>
@@ -2706,7 +2758,7 @@
   <p>The software is MIT licensed; the clinical content is released under <strong>CC BY 4.0</strong> — reuse it, adapt it for your own institution, translate it, as long as you attribute the source. Corrections are welcome and wanted: if a recommendation here misstates the guideline, or a number is wrong, open an issue or a pull request with the citation.</p>
 
   <h2>Version</h2>
-  <p class="src">Version <span id="buildVersion">1.27.0</span>. Content current to the 2026 AHA/ASA acute ischemic stroke guideline, the 2022 AHA/ASA spontaneous ICH guideline, and named trials published through September 2026. Audited line by line against the 2026 guideline text in October 2026. Trials that postdate the AIS guideline are marked <span class="pill">post-guideline</span> and carry no class of recommendation.</p>
+  <p class="src">Version <span id="buildVersion">1.27.0</span>. Content current to the 2026 AHA/ASA acute ischemic stroke guideline, the 2026 AHA/ASA spontaneous ICH guideline (published 17 December 2026), and named trials published through September 2026. Audited line by line against the 2026 guideline text in October 2026. Trials that postdate their source guideline are marked <span class="pill">post-guideline</span> and carry no class of recommendation.</p>
 
   <div class="footer">
     <p>Built as a public resource. No tracking, no analytics, no accounts, no network requests after the first load.</p>

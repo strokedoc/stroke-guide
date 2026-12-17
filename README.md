@@ -31,12 +31,12 @@ Every recommendation carries its class of recommendation and level of evidence.
 Content is derived from published guidelines and peer-reviewed trials:
 
 - Prabhakaran S, et al. **2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke.** *Stroke.* 2026;57. [doi:10.1161/STR.0000000000000513](https://doi.org/10.1161/STR.0000000000000513)
-- Greenberg SM, et al. **2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage.** *Stroke.* 2022;53:e282–e361. [doi:10.1161/STR.0000000000000407](https://doi.org/10.1161/STR.0000000000000407)
+- Ziai WC, Sheth KN, et al. **2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage.** *Stroke.* 2026. [doi:10.1161/STR.0000000000000541](https://doi.org/10.1161/STR.0000000000000541) — replaces the 2022 ICH guideline.
 - Individual trials are cited in-app with DOIs in the trial library.
 
-Content published after a guideline's literature cut-off (OPTION, ENRICH, ANNEXA-I) is labeled as such in-app and carries no class of recommendation.
+Content published after a guideline's literature cut-off (OPTION, for example) is labeled as such in-app and carries no class of recommendation.
 
-**Sourcing transparency.** Every class and level label in this guide was read off the full text of its source guideline, recommendation by recommendation — the 2026 AIS guideline for the ischemic-stroke sections, the 2022 ICH guideline for intracerebral hemorrhage and anticoagulation reversal. Trials published after a guideline are named as trials and carry no class label. If you spot an error, please open an issue.
+**Sourcing transparency.** Every class and level label in this guide was read off the full text of its source guideline, recommendation by recommendation — the 2026 AIS guideline for the ischemic-stroke sections, the 2026 ICH guideline (read from its recommendation tables) for intracerebral hemorrhage and anticoagulation reversal. Trials published after a guideline are named as trials and carry no class label. If you spot an error, please open an issue.
 
 No figures, tables or extended text are reproduced from any copyrighted publication. Recommendations are facts about the literature, restated in the authors' own words.
 
